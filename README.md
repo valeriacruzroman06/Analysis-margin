@@ -16,7 +16,7 @@ y casi todos los clientes compran una sola vez.
 |---|---|---|
 | H1 |Las categorías con mayores descuentos tienen menor margen de contribución, aunque vendan más| sql/01_tamano.sql |
 | H2 | Las categorías con más devoluciones aportan menos económicamente por la pérdida de ingresos y los costos asociados| sql/02_donde.sql |
-| H3 |Un mayor volumen de ventas no implica un mayor margen de contribución | sql/03_cuanto_vale.sql |
+| H3 |Un mayor volumen de ventas no implica un mayor margen de contribución | sql/03_cuanto_vale.sql |  
  
 ## 3. Los datos
 | # | Archivo | Filas |
