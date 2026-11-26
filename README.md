@@ -19,13 +19,15 @@ y casi todos los clientes compran una sola vez.
 | H3 |Un mayor volumen de ventas no implica un mayor margen de contribución | sql/03_cuanto_vale.sql |
  
 ## 3. Los datos
-|customers.csv| un cliente| 
-|products.csv| un producto|
-|orders.csv| un pedido|
-|order_items.csv| una línea de un pedido|
-|returns.csv| una línea devuelta|
-|reviews.csv| la calificación de un pedido|
-|marketing_spend.csv| gasto de un canal en un mes|
+| # | Archivo | Filas |
+|---|---|---|
+| 1 |customers.csv| un cliente| 
+| 2 |products.csv| un producto|
+| 3 |orders.csv| un pedido|
+| 4 |order_items.csv| una línea de un pedido|
+| 4 |returns.csv| una línea devuelta|
+| 5 |reviews.csv| la calificación de un pedido|
+| 6 |marketing_spend.csv| gasto de un canal en un mes|
 
 
  
