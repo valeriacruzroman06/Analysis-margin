@@ -45,6 +45,7 @@ la categoría que más vende es la única que pierde dinero Electrónica es 1.ª
 ## 5. Recomendación
  
 Recomiendo **revisar los descuentos de los productos de Electrónica que pierden dinero y analizar las devoluciones de los productos de Ropa y Calzado con reembolso mayor al 20%** porque **Electrónica genera el 34% de las ventas con margen negativo y las devoluciones le quitan cerca de 13 puntos de margen a Ropa y Calzado**, y lo mediría con **el margen de contribución por categoría y la tasa de reembolso por producto, comparando el cuarto trimestre (Q4: octubre a diciembre de 2026) contra el tercer trimestre (Q3: julio a septiembre de 2026), que es el periodo analizado**.
+
  
 ## 6. Límites
 - **Devoluciones:** se asumió que el producto devuelto no se revende. Si vuelve al inventario, la pérdida de Ropa y Calzado es menor.
