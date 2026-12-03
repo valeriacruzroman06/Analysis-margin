@@ -40,22 +40,13 @@ Es el 34% de las ventas netas, pero su margen es de −$4.167 (−2,8%). Su desc
 Reembolsan el 19,5% y el 18,0% de lo que venden, tres veces más que el resto. Sin devoluciones tendrían un margen cercano al 42%; con ellas, caen al 28–30%. Aun así, Calzado es la categoría que más margen aporta (29,7% del total). **H2 se confirma parcialmente: ** las devoluciones reducen el margen, pero no explican cuáles son las categorías menos rentables. 
 
 ### H3 · Vender más no garantiza ganar más: la categoría que más vende es la única que pierde dinero Electrónica es 1.ª en ventas (34% del total) y última en margen (−$4.167). En las otras siete categorías, el orden de ventas y de margen casi coincide. **H3 se confirma, explicada por un solo caso: ** Electrónica, por sus descuentos.
- 
-## 5. Recomendación
 
-Recomiendo **revisar los descuentos de los productos de Electrónica que pierden dinero y
-analizar las devoluciones de los productos de Ropa y Calzado con reembolso mayor al 20%**
-porque **Electrónica genera el 34% de las ventas con margen negativo y las devoluciones
-le quitan cerca de 13 puntos de margen a Ropa y Calzado**, y lo mediría con **el margen
-de contribución por categoría y la tasa de reembolso por producto, comparando Q4 contra
-Q3 2026**.
-.
+## 5. Recomendación
+ 
+Recomiendo **revisar los descuentos de los productos de Electrónica que pierden dinero y analizar las devoluciones de los productos de Ropa y Calzado con reembolso mayor al 20%** porque **Electrónica genera el 34% de las ventas con margen negativo y las devoluciones le quitan cerca de 13 puntos de margen a Ropa y Calzado**, y lo mediría con **el margen de contribución por categoría y la tasa de reembolso por producto, comparando el cuarto trimestre (Q4: octubre a diciembre de 2026) contra el tercer trimestre (Q3: julio a septiembre de 2026), que es el periodo analizado**.
  
 ## 6. Límites
-- **Devoluciones:** se asumió que el producto devuelto no se revende. Si vuelve al
-  inventario, la pérdida de Ropa y Calzado es menor.
-- **Costos que faltan:** no se incluyen el costo logístico de las devoluciones, las
-  comisiones de pago ni el marketing, así que el margen real es más bajo.
-- **Sin causa de las devoluciones:** los datos no dicen por qué se devuelven los
-  productos (talla, calidad o entrega tardía).
+- **Devoluciones:** se asumió que el producto devuelto no se revende. Si vuelve al inventario, la pérdida de Ropa y Calzado es menor.
+- **Costos que faltan: ** no se incluyen el costo logístico de las devoluciones, las comisiones de pago ni el marketing, así que el margen real es más bajo.
+- **Sin causa de las devoluciones: ** los datos no dicen por qué se devuelven los productos (talla, calidad o entrega tardía).
 - **Un solo trimestre:** no se puede saber si el patrón es por temporada o permanente.
