@@ -32,12 +32,35 @@ y casi todos los clientes compran una sola vez.
 
  
 ## 4. Hallazgos
-### [Título-conclusión del resultado 1]
-### [Título-conclusión del resultado 2]
-### [Título-conclusión del resultado 3]
+### H1 [· Electrónica vende más, pero pierde dinero por sus descuentos
+Es el 34% de las ventas netas, pero su margen es de −$4.167 (−2,8%). Su descuento promedio
+(18,3%) duplica al de las demás categorías. La pérdida se concentra en algunos productos:
+seis de ellos sí ganan (+$4.596). **H1 se confirma.**
+]
+### H2 [· Ropa y Calzado pierden cerca de 13 puntos de margen por devoluciones
+Reembolsan el 19,5% y el 18,0% de lo que venden, tres veces más que el resto. Sin
+devoluciones tendrían un margen cercano al 42%; con ellas, caen al 28–30%. El problema se
+concentra en productos puntuales (hasta 33% de reembolso). ]
+
+### H3 [· La categoría que más vende es la única que pierde dinero
+Electrónica es 1.ª en ventas y última en margen. Calzado, 2.ª en ventas, aporta el 30% del
+margen total. Sin Electrónica, el margen de la empresa pasaría del 19,9% al 31,6%.]
  
 ## 5. Recomendación
-Recomiendo ___ porque ___, y lo mediría con ___.
+
+Recomiendo **revisar los descuentos de los productos de Electrónica que pierden dinero y
+analizar las devoluciones de los productos de Ropa y Calzado con reembolso mayor al 20%**
+porque **Electrónica genera el 34% de las ventas con margen negativo y las devoluciones
+le quitan cerca de 13 puntos de margen a Ropa y Calzado**, y lo mediría con **el margen
+de contribución por categoría y la tasa de reembolso por producto, comparando Q4 contra
+Q3 2026**.
+.
  
 ## 6. Límites
-Qué dato falta y qué no puedo afirmar con estos datos.
+- **Devoluciones:** se asumió que el producto devuelto no se revende. Si vuelve al
+  inventario, la pérdida de Ropa y Calzado es menor.
+- **Costos que faltan:** no se incluyen el costo logístico de las devoluciones, las
+  comisiones de pago ni el marketing, así que el margen real es más bajo.
+- **Sin causa de las devoluciones:** los datos no dicen por qué se devuelven los
+  productos (talla, calidad o entrega tardía).
+- **Un solo trimestre:** no se puede saber si el patrón es por temporada o permanente.
